@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ribadaperruquers.vilanovailageltru.info/sitemap.xml
