@@ -1,6 +1,6 @@
 # Ribada Perruquers
 
-> Perruqueria a Plaça de la Fàbrica Nova, 5, LOC-8, Vilanova i la Geltrú. Ribada Perruquers, amb atenció directa i telèfon de contacte.
+> Perruqueria a Plaça de la Fàbrica Nova, 5, LOC-8, , Vilanova i la Geltrú. Ribada Perruquers, amb atenció directa i telèfon de contacte.
 
 Perruqueria · Vilanova i la Geltrú.
 
@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://ribadaperruquers.vilanovailageltru.info/) — default
-- [Español](https://ribadaperruquers.vilanovailageltru.info/es/)
-- [English](https://ribadaperruquers.vilanovailageltru.info/en/)
+- [Català](https://ribada-perruquers.vilanovailageltru.info/) — default
+- [Español](https://ribada-perruquers.vilanovailageltru.info/es/)
+- [English](https://ribada-perruquers.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://ribadaperruquers.vilanovailageltru.info
-- Sitemap: https://ribadaperruquers.vilanovailageltru.info/sitemap.xml
+- Home: https://ribada-perruquers.vilanovailageltru.info
+- Sitemap: https://ribada-perruquers.vilanovailageltru.info/sitemap.xml
